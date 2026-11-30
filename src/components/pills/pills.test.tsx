@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
-import type { Day } from "../engine/almanac";
+import type { Day } from "../../engine/almanac";
 import { NotePills, SourceList } from "./pills";
 
 afterEach(cleanup);

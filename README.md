@@ -7,6 +7,27 @@ Tong Shu almanac and date-selection app, served at [lelcodes.github.io/tong-shu]
 - `npm install` installs dependencies and wires the pre-push hook.
 - `npm run dev` starts the Vite dev server.
 
+## Where to Find Things
+
+```
+src/
+├── App.tsx              shell: tabs, settings, header, footer
+├── App.css              all styles
+├── pages/
+│   ├── date-view/       Date View tab: DateSelection.tsx, its table and sorting
+│   ├── calendar-view/   Calendar View tab: Calendar.tsx
+│   └── about/           About tab: About.tsx, Formulas.tsx, Sources.tsx
+├── components/
+│   ├── people-panel/    people and place inputs shared by the tabs
+│   ├── pills/           rating and activity pills
+│   └── RangePicker.tsx  date range picker
+├── engine/              almanac calculations
+├── data/                bundled source snapshots
+├── format.ts            date and text formatting
+├── route.ts             tab and URL hash routing
+└── settings.ts          saved settings
+```
+
 ## Included Tooling
 
 | Item             | Definition                                                                                                                               |

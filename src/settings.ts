@@ -1,7 +1,7 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import localDefaults from "virtual:local-defaults";
-import { monthOf } from "./components/format";
+import { monthOf } from "./format";
 import type { EventPlace } from "./engine/almanac";
 import type { BirthInput } from "./engine/rules";
 

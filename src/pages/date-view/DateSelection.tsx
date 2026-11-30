@@ -1,18 +1,18 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import { useMemo, useState, type ReactNode } from "react";
-import { byRank, yearInfo, type Day } from "../engine/almanac";
+import { byRank, yearInfo, type Day } from "../../engine/almanac";
 import {
   branchRows,
   natalBranches,
   wheelLines,
   yearRelations,
   type BranchRow,
-} from "../engine/reference";
-import { STEM_ELEMENTS, type LunarYearInfo, type Person, type Tier } from "../engine/rules";
+} from "../../engine/reference";
+import { STEM_ELEMENTS, type LunarYearInfo, type Person, type Tier } from "../../engine/rules";
 import { excludedColumns, weddingColumns } from "./columns";
-import { TIER_LABELS, TIER_ORDER, TIER_TIPS, monthLabel } from "./format";
-import { Gz, Pill, SpringPill, VerdictPill } from "./pills";
+import { TIER_LABELS, TIER_ORDER, TIER_TIPS, monthLabel } from "../../format";
+import { Gz, Pill, SpringPill, VerdictPill } from "../../components/pills/pills";
 import { SortableTable } from "./SortableTable";
 import { nextSort, sortRows, type Sort, type Sortable } from "./sorting";
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Day } from "../engine/almanac";
+import type { Day } from "../../engine/almanac";
 import type { Column } from "./columns";
 import { nextSort, sortRows } from "./sorting";
 

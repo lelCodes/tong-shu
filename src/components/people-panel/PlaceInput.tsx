@@ -7,7 +7,7 @@ import {
   searchPlaces,
   type PlaceHit,
   type ResolvedPlace,
-} from "../engine/geocode";
+} from "../../engine/geocode";
 
 interface Props {
   label: string;

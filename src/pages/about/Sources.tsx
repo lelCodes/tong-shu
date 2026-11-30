@@ -1,8 +1,8 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import type { ReactNode } from "react";
-import type { Manifest } from "../data/snapshots";
-import { useManifest } from "../data/useManifest";
+import type { Manifest } from "../../data/snapshots";
+import { useManifest } from "../../data/useManifest";
 
 export function Ext({ href, children }: { href: string; children: ReactNode }) {
   return (

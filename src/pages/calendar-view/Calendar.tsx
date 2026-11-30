@@ -1,7 +1,7 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import type { ReactNode } from "react";
-import { SOURCE_LABELS, dayDetail, yearInfo, type Day, type Snapshots } from "../engine/almanac";
+import { SOURCE_LABELS, dayDetail, yearInfo, type Day, type Snapshots } from "../../engine/almanac";
 import {
   ACTIVITIES,
   MANSIONS,
@@ -10,8 +10,8 @@ import {
   ganzhiPinyin,
   lunarDateEn,
   nineStarEn,
-} from "../engine/dictionary";
-import { TIER_LABELS, monthLabel } from "./format";
+} from "../../engine/dictionary";
+import { TIER_LABELS, monthLabel } from "../../format";
 import {
   Bi,
   Gz,
@@ -24,7 +24,7 @@ import {
   VerdictPill,
   AdjustedPill,
   OverallPill,
-} from "./pills";
+} from "../../components/pills/pills";
 
 const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const KEY_TERMS = new Set(["嫁娶", "纳采", "订盟"]);

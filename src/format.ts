@@ -1,7 +1,7 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
-import type { Day } from "../engine/almanac";
-import type { Tier } from "../engine/rules";
+import type { Day } from "./engine/almanac";
+import type { Tier } from "./engine/rules";
 
 export const TIER_ORDER: Tier[] = ["Recommended", "Acceptable", "Caution", "Excluded"];
 

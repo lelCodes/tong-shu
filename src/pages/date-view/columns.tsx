@@ -2,8 +2,8 @@
 
 import type { ReactNode } from "react";
 import type { SortDir } from "./sorting";
-import type { Day } from "../engine/almanac";
-import { lunarDateEn } from "../engine/dictionary";
+import type { Day } from "../../engine/almanac";
+import { lunarDateEn } from "../../engine/dictionary";
 import {
   AdjustedPill,
   Bi,
@@ -15,8 +15,8 @@ import {
   SourceList,
   TabooPills,
   VerdictPill,
-} from "./pills";
-import { picks } from "./format";
+} from "../../components/pills/pills";
+import { picks } from "../../format";
 
 export interface Column {
   key: string;

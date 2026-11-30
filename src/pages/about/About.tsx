@@ -1,9 +1,9 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import type { ReactNode } from "react";
-import { OFFICERS, TIAN_SHEN } from "../engine/dictionary";
-import type { Tier } from "../engine/rules";
-import { TIER_LABELS, TIER_ORDER } from "./format";
+import { OFFICERS, TIAN_SHEN } from "../../engine/dictionary";
+import type { Tier } from "../../engine/rules";
+import { TIER_LABELS, TIER_ORDER } from "../../format";
 import { Formulas } from "./Formulas";
 import { Ext, List, Sources } from "./Sources";
 

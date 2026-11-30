@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { weddingColumns } from "./components/columns";
+import { weddingColumns } from "./pages/date-view/columns";
 import {
   countryOf,
   NARROW_SCREEN,

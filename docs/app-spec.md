@@ -220,7 +220,10 @@ Top to bottom:
 
 | Path | Contents | Committed |
 |---|---|---|
-| `src/` | the site | yes |
+| `src/pages/` | one folder per tab: `date-view/`, `calendar-view/`, `about/` | yes |
+| `src/components/` | pieces shared by the tabs: `people-panel/`, `pills/`, `RangePicker.tsx` | yes |
+| `src/engine/`, `src/data/` | almanac calculations, snapshot loading | yes |
+| `src/` (root files) | app shell `App.tsx`, all styles `App.css`, `format.ts`, `route.ts`, `settings.ts` | yes |
 | `public/data/` | trimmed snapshot JSON and the reliability manifest | yes |
 | `docs/` | this spec, the recapture notes, the history comparison and the glossary | yes |
 | `pipeline/` | Python rules reference (`zeri.py`, `glossary.py`, `translate.py`), fetch, parse, compare and export scripts, source JSON, `tests/test_history.py`, `requirements.txt` | yes |

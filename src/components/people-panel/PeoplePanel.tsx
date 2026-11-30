@@ -1,10 +1,10 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import { useId, type ReactNode } from "react";
-import type { EventPlace } from "../engine/almanac";
-import type { BirthInput, Person, SpouseBasis } from "../engine/rules";
+import type { EventPlace } from "../../engine/almanac";
+import type { BirthInput, Person, SpouseBasis } from "../../engine/rules";
 import { DraftInput } from "./DraftInput";
-import { hourAfter } from "./format";
+import { hourAfter } from "../../format";
 import { PlaceInput } from "./PlaceInput";
 
 interface Props {

@@ -1,16 +1,16 @@
 // Tong Shu. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import type { ReactNode } from "react";
-import { SOURCE_LABELS, type Day } from "../engine/almanac";
-import { en, ganzhiEn, ganzhiPinyin } from "../engine/dictionary";
+import { SOURCE_LABELS, type Day } from "../../engine/almanac";
+import { en, ganzhiEn, ganzhiPinyin } from "../../engine/dictionary";
 import {
   VIRTUE_TIP,
   tabooTip,
   type Assessment,
   type LunarYearInfo,
   type Tier,
-} from "../engine/rules";
-import { SOURCE_TIPS, TIER_LABELS, TIER_TIPS, signed } from "./format";
+} from "../../engine/rules";
+import { SOURCE_TIPS, TIER_LABELS, TIER_TIPS, signed } from "../../format";
 
 const VERDICT_TIPS: Record<string, string> = {
   Excellent: "A score of +4 or more, with no serious conflicts.",
