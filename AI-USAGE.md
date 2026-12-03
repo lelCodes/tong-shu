@@ -4,9 +4,9 @@
 
 | Measure | Lines added |
 |---|---|
-| **By Claude** | 14,823 |
+| **By Claude** | 14,824 |
 | **By the author** | 16 |
-| **Total since baseline** | 14,839 |
+| **Total since baseline** | 14,840 |
 
 Baseline commit `a09c643` (2026-10-02). Regenerate with `node scripts/ai-attribution.mjs`.
 
@@ -21,6 +21,7 @@ Baseline commit `a09c643` (2026-10-02). Regenerate with `node scripts/ai-attribu
 | `chore` | 3 | 60 | 0 |
 | `fix` | 2 | 13 | 0 |
 | `dependabot-fix` | 2 | 9 | 0 |
+| `docs` | 1 | 1 | 0 |
 | `merge` | 1 | 0 | 0 |
 | `merge-conflict` | 1 | 0 | 0 |
 
@@ -50,4 +51,4 @@ Baseline commit `a09c643` (2026-10-02). Regenerate with `node scripts/ai-attribu
 - `local/**`
 - `pipeline/data/**`
 
-_Generated 2026-11-30 03:24:38Z.
+_Generated 2026-12-03 21:41:16Z.
